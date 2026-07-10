@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#0d1117"></rect>
+
+  <!-- Subtle corner neural pattern -->
+  <g opacity="0.18" stroke="#58a6ff" stroke-width="1.5" fill="none">
+    <line x1="70" y1="70" x2="130" y2="40"></line>
+    <line x1="70" y1="70" x2="150" y2="100"></line>
+    <line x1="130" y1="40" x2="190" y2="75"></line>
+    <line x1="150" y1="100" x2="220" y2="120"></line>
+    <circle cx="70" cy="70" r="5" fill="#58a6ff"></circle>
+    <circle cx="130" cy="40" r="4" fill="#58a6ff"></circle>
+    <circle cx="150" cy="100" r="4" fill="#58a6ff"></circle>
+    <circle cx="190" cy="75" r="4" fill="#58a6ff"></circle>
+    <circle cx="220" cy="120" r="5" fill="#58a6ff"></circle>
+  </g>
+
+  <g opacity="0.15" stroke="#2dd4bf" stroke-width="1.5" fill="none">
+    <line x1="980" y1="70" x2="1040" y2="40"></line>
+    <line x1="980" y1="70" x2="1060" y2="110"></line>
+    <line x1="1040" y1="40" x2="1110" y2="80"></line>
+    <line x1="1060" y1="110" x2="1130" y2="130"></line>
+    <circle cx="980" cy="70" r="5" fill="#2dd4bf"></circle>
+    <circle cx="1040" cy="40" r="4" fill="#2dd4bf"></circle>
+    <circle cx="1060" cy="110" r="4" fill="#2dd4bf"></circle>
+    <circle cx="1110" cy="80" r="4" fill="#2dd4bf"></circle>
+    <circle cx="1130" cy="130" r="5" fill="#2dd4bf"></circle>
+  </g>
+
+  <!-- Title -->
+  <text x="600" y="125" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#ffffff">
+    Introduction to Large Language Models — NPTEL
+  </text>
+
+  <!-- Accent line -->
+  <rect x="390" y="150" width="420" height="3" fill="#2dd4bf"></rect>
+
+  <!-- Subtitle -->
+  <text x="600" y="195" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="500" fill="#58a6ff">
+    NPTEL Course Notes
+  </text>
+</svg>
